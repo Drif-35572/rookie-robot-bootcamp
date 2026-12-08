@@ -1,0 +1,37 @@
+ROOKIE ROBOT BOOTCAMP: HOW TO SHARE IT
+======================================
+
+This folder is the whole game: index.html plus the img folder.
+Keep them together. The game needs no server code and no install.
+
+PLAY IT ON THIS COMPUTER
+  Unzip the folder and double-click index.html.
+  It works offline, but it needs the internet for its fonts,
+  the YouTube videos and the BIOBUZZ simulator links.
+
+PUT IT ONLINE FOR FREE WITH GITHUB PAGES
+  1. Sign in at github.com and create a new PUBLIC repository,
+     for example "rookie-bootcamp".
+  2. Click "Add file" > "Upload files". Drag in index.html AND
+     the img folder (unzipped). Click "Commit changes".
+  3. Go to Settings > Pages. Under "Build and deployment",
+     choose "Deploy from a branch", branch "main", folder "/ (root)".
+     Click Save.
+  4. After a minute or two the game is live at:
+     https://YOUR-USERNAME.github.io/rookie-bootcamp/
+  Share that link with recruits. To update the game later,
+  upload the new index.html over the old one.
+
+ANY OTHER WEB HOST
+  Upload index.html and the img folder to the same place on any
+  static web host or school website.
+
+GOOD TO KNOW
+  - Progress is saved in each player's browser. A different device,
+    a private window or clearing browser data starts them over.
+  - Finishers can press "Copy summary" on the certificate and paste
+    it into your team chat as proof they completed bootcamp.
+  - Photos come from Game Manual 0 (CC BY-NC 2.0, non-commercial use
+    only) and FTC Docs (BSD 3-Clause). Keep the credits in the
+    game's footer, and don't use the game in anything that is sold.
+  - This is an unofficial team training game, not endorsed by FIRST.
