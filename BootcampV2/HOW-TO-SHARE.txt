@@ -1,0 +1,22 @@
+ROOKIE ROBOT BOOTCAMP V2
+
+TRY IT ON THIS COMPUTER
+Double-click index.html. Keep world.js and the img folder next to it.
+
+PUT IT ONLINE (GitHub Pages)
+1. Upload these to your repository: index.html, world.js, licences.txt and the whole img folder.
+2. The "source" folder is for changing the game later. It does not need to be uploaded.
+
+A new repository or folder gives V2 its own address and leaves the first bootcamp online.
+Uploading over the first bootcamp's files replaces it. Keep a copy of the old files first.
+
+If V2 is under the same drif-35572.github.io address, people keep the progress they already have,
+as long as they use the same browser on the same device.
+
+TRY IT ON A PHONE
+Put it online first, then open its address on the phone.
+Phones start with lighter graphics. Change it in Menu > Use full graphics.
+If the 3D camp is slow, use Menu > Simple list view. All the lessons are the same there.
+
+KEEP IT FREE
+Some photos may be used for non-commercial purposes only, so do not sell it or put ads on it.
